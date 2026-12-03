@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blash Bakes | Fresh & Delicious</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+  <div class="logo-container">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHAJlcgedwLiKuZSFm-quJs0vgeHTMoQ05A-UNbPgO6Q&s=10" alt="T-Dan Bakery Logo" class="logo-img" />
+    <span class="logo-text">Blash Bakes</span>
+  </div>
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#contact">Contact</a></li>
+     <li><a href="#menu">Menu</a></li>
+
+     <div class="phone">
+
+            <div class="phone-icon"><i class="bi bi-telephone-fill"></i></div>
+            
+        <div class="phone-text">
+            <span>Call Us</span>
+            <strong>+089 683 4834</strong>
+
+        </div>
+        </div>
+    </nav>
+    </ul>
+  </nav>
+   </div>
+</header>
+
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <h1>Freshly Baked with Love</h1>
+    <p>Discover our delicious cakes, pastries, and bread made daily with passion.</p>
+    <button onclick="scrollToProducts()">Shop Now</button>
+  </section>
+
+
+<!-- Complete Menu Section -->
+<section class="menu">
+  <h2>Complete Menu</h2>
+
+  <!-- Category Buttons -->
+  <div class="menu-buttons">
+    <button class="btn active" data-category="all">All</button>
+    <button class="btn" data-category="cakes">Cakes</button>
+    <button class="btn" data-category="breads">Breads & Rolls</button>
+    <button class="btn" data-category="pastries">Pastries</button>
+    <button class="btn" data-category="vegan">Vegan/GF</button>
+  </div>
+
+  <!-- Product Gallery -->
+  <div class="menu-gallery">
+    <!-- Cakes -->
+    <div class="menu-item" data-category="cakes">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQZfO3b3MX3dyTPg-KU_BEpRdlgfrr7loiI80ajEL49w&s=10" alt="Chocolate Cake">
+      <h3>Chocolate Cake</h3>
+      <p>Rich, moist, and layered with fudge frosting.</p>
+    </div>
+
+    <div class="menu-item" data-category="cakes">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr34NwKzhoQ39qa4auneHJ9vi3o-8IBoeE-Ealw8ZJ7w&s=10" alt="Vanilla Cream Cake">
+      <h3>Vanilla Cream Cake</h3>
+      <p>Light sponge cake with whipped vanilla icing.</p>
+    </div>
+
+    <div class="menu-item" data-category="cakes">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8zNKBYNZRMuo7Tcz5QD9-8c2YbQPvi7jc4SUUoPdJeQ&s=10" alt="Vanilla Cream Cake">
+      <h3>Vanilla Cream Cake</h3>
+      <p>Light sponge cake with whipped vanilla icing.</p>
+    </div>
+
+    <!-- Breads -->
+    <div class="menu-item" data-category="breads">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRHFg5g97staIvhI75Sf_VvCYecBDiYddO6xPf1l2ubQ&s=10" alt="Sourdough Bread">
+      <h3>Sourdough Bread</h3>
+      <p>Crusty and tangy artisan sourdough loaf.</p>
+    </div>
+
+    <div class="menu-item" data-category="breads">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwBwE8iziIhcssnc1djHKWY0rHGySQssKTeKAefDi1lg&s=10" alt="Sourdough Bread">
+      <h3>Sourdough Bread</h3>
+      <p>Crusty and tangy artisan sourdough loaf.</p>
+    </div>
+
+    <div class="menu-item" data-category="breads">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyVsbfNNIC3jmhyETZE-9Am7Vg7NGemD-NitkMZV9njA&s=10" alt="Sourdough Bread">
+      <h3>Sourdough Bread</h3>
+      <p>Crusty and tangy artisan sourdough loaf.</p>
+    </div>
+
+    <!-- Pastries -->
+    <div class="menu-item" data-category="pastries">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToECex9ISe2y5vGgT_A1VEGNd_2mk9qIn02-2maZ9GfQ&s=10" alt="Croissant">
+      <h3>Butter Croissant</h3>
+      <p>Flaky layers of buttery pastry perfection.</p>
+    </div>
+
+    <div class="menu-item" data-category="pastries">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHbCuufF_TQqhhKDONoyecNqBnIPfXFQUH3D__dijcFw&s=10" alt="Croissant">
+      <h3>Butter Croissant</h3>
+      <p>Flaky layers of buttery pastry perfection.</p>
+    </div>
+
+    <div class="menu-item" data-category="pastries">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS50KuWUikqaO3aL_DYNxd5pQFYgsKzVbUFrYgFDZSvoA&s=10" alt="Croissant">
+      <h3>Butter Croissant</h3>
+      <p>Flaky layers of buttery pastry perfection.</p>
+    </div>
+
+    <!-- Vegan/GF -->
+    <div class="menu-item" data-category="vegan">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF7YD_c5xIaSu30QY8v_BNQ1moNldZXYi7bC9KpvlZeg&s=10" alt="Vegan Muffin">
+      <h3>Vegan Blueberry Muffin</h3>
+      <p>Soft, sweet, and completely dairy-free.</p>
+    </div>
+
+    <div class="menu-item" data-category="vegan">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSB4veJgbHrRYcHN6wsX4wtzCFyOCMsuTARKP2NaA4aiw&s=10" alt="Vegan Muffin">
+      <h3>Vegan Blueberry Muffin</h3>
+      <p>Soft, sweet, and completely dairy-free.</p>
+    </div>
+
+    <div class="menu-item" data-category="vegan">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcerU0J0-Obdm_-kAzuoxAlbK1adi0fWInyAedB3yNmw&s=10" alt="Vegan Muffin">
+      <h3>Vegan Blueberry Muffin</h3>
+      <p>Soft, sweet, and completely dairy-free.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Product Section -->
+  <section id="products" class="product-section">
+    <h2>Our Products</h2>
+    <div class="product-grid" id="product-list">
+      <!-- Products will be added by JavaScript -->
+    </div>
+  </section>
+
+<!-- Our Promise Section -->
+<section class="promise">
+  <h2>Our Promise: Quality and Care</h2>
+
+  <div class="promise-container">
+    <div class="promise-card">
+      <span class="emoji-icon">🌱</span>
+      <h3>Real Ingredients</h3>
+      <p>No mixes, no artificial flavors. We use real butter, farm eggs, and stone-ground flour.</p>
+    </div>
+
+    <div class="promise-card">
+      <span class="emoji-icon">🍰</span>
+      <h3>Simple Customization</h3>
+      <p>Easily add a custom message or request dietary adjustments right on the product page.</p>
+    </div>
+
+    <div class="promise-card">
+      <span class="emoji-icon">⭐</span>
+      <h3>Rave Reviews</h3>
+      <p>Our 5-star rating proves our dedication to taste, presentation, and service.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- About Section -->
+  <section id="about">
+  <div class="about-container">
+    <div class="about-image">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWOkjvn59OICW2XnVU3k4lqlfYnpZkTJ2cF5eipkZgHg&s=10" alt="Inside T-Dan's Oven ">
+    </div>
+
+    <div class="about-text">
+      <h2>We Bake Every Item From The Core Of Our Hearts</h2>
+      <p>
+      "At Blash Bakes, our philosophy is simple: Time is the secret ingredient. In a world of fast food, 
+      we choose the old way—the slow way. Our name isn't just a name; it’s a promise. Every loaf of bread, every 
+      flaky croissant, and every decadent pastry is born from the heat of a meticulously tended oven. This high, 
+      consistent heat is what gives our sourdough its legendary crust, our cakes their deep flavor, and our pastries 
+      their perfect color. We use only natural, locally-sourced ingredients, but it’s the patience and the fire that truly make the difference. 
+      Come taste the tradition."
+    </p>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+  <footer class="footer">
+        <div class="footer-container">
+
+            <!-- Office Address -->
+            <div class="footer-column">
+                <h3>Office Address</h3>
+
+                <ul class="contact-info">
+                    <li>
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>123 Street, New York, USA</span>
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-phone"></i>
+                        <span>+012 345 67890</span>
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>info@example.com</span>
+                    </li>
+                </ul>
+
+                <div class="social-links">
+                    <a href="#" aria-label="Twitter">
+                        <i class="fa-brands fa-twitter"></i>
+                    </a>
+                    <a href="#" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="#" aria-label="YouTube">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+                    <a href="#" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Quick Links 1 -->
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+
+                <ul class="quick-links">
+                    <li><a href="#"><i class="fa-solid fa-chevron-right"></i> About Us</a></li>
+                    <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Contact Us</a></li>
+                    <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Our Services</a></li>
+                    <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Terms &amp; Condition</a></li>
+                    <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Support</a></li>
+                </ul>
+            </div>
+
+            <!-- Quick Links 2 -->
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+
+                <ul class="quick-links">
+                    <li><a href="#"><i class="fa-solid fa-chevron-right"></i> About Us</a></li>
+                    <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Contact Us</a></li>
+                    <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Our Services</a></li>
+                    <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Terms &amp; Condition</a></li>
+                    <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Support</a></li>
+                </ul>
+            </div>
+
+
+    </footer>
+
+  <script src="script.js"></script>
+  
+<script>
+  // Product filtering
+  const buttons = document.querySelectorAll('.menu-buttons .btn');
+  const items = document.querySelectorAll('.menu-item');
+
+  buttons.forEach(button => {
+    button.addEventListener('click', () => {
+      buttons.forEach(btn => btn.classList.remove('active'));
+      button.classList.add('active');
+
+      const category = button.getAttribute('data-category');
+      items.forEach(item => {
+        item.style.display = (category === 'all' || item.getAttribute('data-category') === category)
+          ? 'block' : 'none';
+      });
+    });
+  });
+
+  // Modal functionality
+  const modal = document.getElementById('productModal');
+  const modalImg = document.getElementById('modalImg');
+  const modalTitle = document.getElementById('modalTitle');
+  const modalDesc = document.getElementById('modalDesc');
+  const closeModal = document.querySelector('.close');
+
+  document.querySelectorAll('.view-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      modal.style.display = 'flex';
+      modalImg.src = btn.getAttribute('data-img');
+      modalTitle.textContent = btn.getAttribute('data-title');
+      modalDesc.textContent = btn.getAttribute('data-desc');
+    });
+  });
+
+  closeModal.addEventListener('click', () => {
+    modal.style.display = 'none';
+  });
+
+  window.addEventListener('click', e => {
+    if (e.target === modal) modal.style.display = 'none';
+  });
+</script>
+<script>
+  function searchProducts() {
+    const input = document.getElementById("searchInput").value.toLowerCase();
+    const items = document.querySelectorAll(".menu-item");
+
+    items.forEach(item => {
+      const name = item.querySelector("h3").textContent.toLowerCase();
+      if (name.includes(input)) {
+        item.style.display = "block";
+      } else {
+        item.style.display = "none";
+      }
+    });
+  }
+</script>
+
+
+</body>
+</html>
