@@ -9,34 +9,28 @@
 </head>
 <body>
   <!-- Header -->
-  <header>
+  
+<header>
   <div class="logo-container">
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHAJlcgedwLiKuZSFm-quJs0vgeHTMoQ05A-UNbPgO6Q&s=10" alt="T-Dan Bakery Logo" class="logo-img" />
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHAJlcgedwLiKuZSFm-quJs0vgeHTMoQ05A-UNbPgO6Q&s=10"
+      alt="Blash Bakes Logo" class="logo-img" />
     <span class="logo-text">Blash Bakes</span>
   </div>
+
   <nav>
     <ul>
       <li><a href="#home">Home</a></li>
-      <li><a href="#products">Products</a></li>
+      <li><a href="#menu">Menu</a></li>
       <li><a href="#about">About Us</a></li>
-      <li><a href="#contact">Contact</a></li>
-     <li><a href="#menu">Menu</a></li>
-
-     <div class="phone">
-
-            <div class="phone-icon"><i class="bi bi-telephone-fill"></i></div>
-            
-        <div class="phone-text">
-            <span>Call Us</span>
-            <strong>+089 683 4834</strong>
-
-        </div>
-        </div>
-    </nav>
+      <li><a href="#promises">Promises</a></li>
     </ul>
   </nav>
-   </div>
+
+  <div class="header-action">
+    <a href="#contact" class="order-btn">Contact Us</a>
+  </div>
 </header>
+
 
 
   <!-- Hero Section -->
@@ -48,7 +42,7 @@
 
 
 <!-- Complete Menu Section -->
-<section class="menu">
+<section id="menu" class="menu">
   <h2>Complete Menu</h2>
 
   <!-- Category Buttons -->
@@ -140,16 +134,10 @@
   </div>
 </section>
 
-<!-- Product Section -->
-  <section id="products" class="product-section">
-    <h2>Our Products</h2>
-    <div class="product-grid" id="product-list">
-      <!-- Products will be added by JavaScript -->
-    </div>
-  </section>
+
 
 <!-- Our Promise Section -->
-<section class="promise">
+<section id="promises" class="promise">
   <h2>Our Promise: Quality and Care</h2>
 
   <div class="promise-container">
@@ -196,63 +184,79 @@
 </section>
 
 <!-- Footer -->
-  <footer class="footer">
-        <div class="footer-container">
+  
+<!-- Footer Section -->
+<footer class="footer" id="contact">
+    <div class="footer-container">
 
-            <!-- Office Address -->
-            <div class="footer-column">
-                <h3>Office Address</h3>
+        <!-- Bakery Information -->
+        <div class="footer-brand">
+            <h2>Blash <span>Bakes</span></h2>
+            <p>
+                Freshly baked with love. We bring you delicious
+                cakes, pastries and bread, made with passion
+                and the finest ingredients.
+            </p>
 
-                <ul class="contact-info">
-                    <li>
-                        <i class="fa-solid fa-location-dot"></i>
-                        <span>123 Street, New York, USA</span>
-                    </li>
-
-                    <li>
-                        <i class="fa-solid fa-phone"></i>
-                        <span>+012 345 67890</span>
-                    </li>
-
-                    <li>
-                        <i class="fa-solid fa-envelope"></i>
-                        <span>info@example.com</span>
-                    </li>
-                </ul>
-              </div>
-
-                <div class="social-links">
-                    <a href="#" aria-label="Twitter">
-                        <i class="fa-brands fa-twitter"></i>
-                    </a>
-                    <a href="#" aria-label="Facebook">
-                        <i class="fa-brands fa-facebook-f"></i>
-                    </a>
-                    <a href="#" aria-label="YouTube">
-                        <i class="fa-brands fa-youtube"></i>
-                    </a>
-                    <a href="#" aria-label="LinkedIn">
-                        <i class="fa-brands fa-linkedin-in"></i>
-                    </a>
-                </div>
-            
-
-            <!-- Quick Links 1 -->
-            <div class="footer-column">
-                <h3>Quick Links</h3>
-
-                <ul class="quick-links">
-                    <li><a href="#"><i class="fa-solid fa-chevron-right"></i> About Us</a></li>
-                    <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Contact Us</a></li>
-                    <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Our Services</a></li>
-                    <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Terms &amp; Condition</a></li>
-                    <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Support</a></li>
-                </ul>
+            <div class="social-links">
+                <a href="#" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <a href="#" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="#" aria-label="WhatsApp">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+                <a href="#" aria-label="TikTok">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
             </div>
+        </div>
 
+        <!-- Quick Links -->
+        <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Our Menu</a></li>
+                <li><a href="#promises">Promises</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
 
+        <!-- Contact Information -->
+        <div class="footer-column">
+            <h3>Get In Touch</h3>
 
-    </footer>
+            <ul class="contact-info">
+                <li>
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>Your Bakery Address</span>
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-phone"></i>
+                    <a href="tel:+0896834834">+089 683 4834</a>
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-envelope"></i>
+                    <a href="mailto:your@email.com">your@email.com</a>
+                </li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- Copyright -->
+    <div class="footer-bottom">
+        <p>© 2026 <strong>Blash Bakes</strong>. All Rights Reserved.</p>
+        <p>Made with <span>♥</span> and fresh ingredients.</p>
+    </div>
+</footer>
+
     
 
   <script src="script.js"></script>

@@ -16,28 +16,11 @@ header {
   width: 100%;
   padding: 15px 40px;
   box-sizing: border-box;
-
+  gap:20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
 }
-
-
-.search-box:focus-within {
-  width: 260px; 
-}
-@media (max-width: 768px) {
-  .search-box {
-    margin-top: 10px;
-    width: 100%;
-  }
-}
-
-@media (max-width: 768px) {
-  .search-box {
-    margin-top: 10px;
-    width: 100%;
-  }
-}
-
-
 
 /* Logo Styles */
 .logo-container {
@@ -67,7 +50,8 @@ nav ul {
   list-style: none;
   display: flex;
   align-items: center;
-  gap: 25px;
+  justify-content: center;
+  gap: 30px;
   margin: 0;
   padding: 0;
 }
@@ -77,36 +61,36 @@ nav a {
   text-decoration: none;
   color: white;
   font-weight: 500;
+  white-space: nowrap;
 }
 
 nav a:hover {
   color: #ff7b54;
 }
- .phone{
+/* Header Action Button */
+
+.header-action {
     justify-self: end;
     display: flex;
     align-items: center;
-    gap: 15px;
-  }
-  
- 
-  .phone-text {
-    display: flex;
-    flex-direction: column;
-    text-align: right;
-  }
+}
 
-  .phone-text span{
-    color: white;
-    font-size: 14px;
-    margin-top: 3px;
-  }
-  .phone-text strong{
-    color: white;
-    font-size: 18px;
-    font-weight: 500;
-  }
+.order-btn {
+    display: inline-block;
+    background-color: #fff9f3;
+    color: #ac6a14;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
 
+.order-btn:hover {
+    background-color: #ffddd2;
+    transform: translateY(-3px);
+}
 .cart {
   font-size: 1.8em;
   cursor: pointer;
@@ -221,7 +205,12 @@ nav a:hover {
   font-weight: bold;
   color: #ff7b54;
 }
-
+#menu{
+  scroll-margin-top: 90px;
+#promises {
+  scroll-margin-top: 90px;
+}
+}
 /* About Section */
 .about {
   background-color: #fff0eb;
@@ -586,114 +575,159 @@ nav a:hover {
   }
 }
 /* Footer */
+
+/* ===== FOOTER ===== */
+
 .footer {
-    width: 100%;
-    background-color: #1c1816;
-    color: #ffffff;
-    padding: 80px 5.4%;
+    background-color: #2b211e;
+    color: #fff9f3;
+    padding: 65px 8% 20px;
 }
 
 .footer-container {
     display: grid;
-    grid-template-columns: 1.15fr 1.1fr 1.1fr 1fr;
-    gap: 35px;
-    max-width: 1400px;
-    margin: 0 auto;
+    grid-template-columns: 1.5fr 1fr 1.2fr;
+    gap: 60px;
+    max-width: 1200px;
+    margin: auto;
+    padding-bottom: 45px;
 }
 
-/* Column headings */
+/* Bakery Brand */
+
+.footer-brand h2 {
+    font-size: 30px;
+    color: #fff9f3;
+    margin-bottom: 15px;
+}
+
+.footer-brand h2 span {
+    color: #f2a6a0;
+}
+
+.footer-brand p {
+    color: #d6c9c3;
+    line-height: 1.8;
+    max-width: 320px;
+    font-size: 15px;
+}
+
+/* Footer Headings */
+
 .footer-column h3 {
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: 25px;
-    font-weight: 700;
+    font-size: 21px;
+    color: #f2a6a0;
     margin-bottom: 22px;
-    white-space: nowrap;
 }
 
-/* Remove default list styling */
+/* Footer Lists */
+
 .footer-column ul {
     list-style: none;
+    padding: 0;
+    margin: 0;
 }
 
-/* Contact information */
+.footer-column ul li {
+    margin-bottom: 15px;
+}
+
+.footer-column a {
+    color: #d6c9c3;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.footer-column a:hover {
+    color: #f2a6a0;
+    padding-left: 5px;
+}
+
+/* Contact Information */
+
 .contact-info li {
     display: flex;
     align-items: center;
-    gap: 17px;
-    margin-bottom: 13px;
-    font-size: 16px;
+    gap: 13px;
+    color: #d6c9c3;
 }
 
 .contact-info i {
+    color: #f2a6a0;
     width: 18px;
-    color: #ffffff;
-    text-align: center;
 }
 
-/* Quick links */
-.quick-links li {
-    margin-bottom: 13px;
-}
+/* Social Media */
 
-.quick-links a {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    color: #ffffff;
-    text-decoration: none;
-    font-size: 16px;
-    transition: color 0.3s ease;
-}
-
-.quick-links i {
-    font-size: 14px;
-}
-
-.quick-links a:hover {
-    color: #e8a52b;
-}
-
-/* Social media icons */
 .social-links {
     display: flex;
-    gap: 5px;
-    margin-top: 20px;
+    gap: 12px;
+    margin-top: 25px;
 }
 
 .social-links a {
-    width: 39px;
-    height: 39px;
-    border: 1px solid #ffffff;
+    width: 40px;
+    height: 40px;
+    border: 1px solid #f2a6a0;
     border-radius: 50%;
     display: flex;
-    justify-content: center;
     align-items: center;
-    color: #ffffff;
+    justify-content: center;
+    color: #f2a6a0;
     text-decoration: none;
     transition: 0.3s ease;
 }
 
 .social-links a:hover {
-    background-color: #e8a52b;
-    border-color: #e8a52b;
-    color: #1c1816;
+    background-color: #f2a6a0;
+    color: #2b211e;
+    transform: translateY(-4px);
 }
 
-/* Photo gallery */
-.gallery {
-    display: grid;
-    grid-template-columns: repeat(3, 75px);
-    gap: 8px;
+/* Copyright Section */
+
+.footer-bottom {
+    border-top: 1px solid #57443e;
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    color: #c5b5ae;
+    font-size: 14px;
 }
 
-.gallery img {
-    width: 75px;
-    height: 76px;
-    object-fit: cover;
-    border: 4px solid #ffffff;
-    border-radius: 6px;
-    display: block;
+.footer-bottom p {
+    margin: 0;
 }
+
+.footer-bottom span {
+    color: #f2a6a0;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .footer {
+        padding: 50px 7% 20px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .footer-brand p {
+        max-width: 100%;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
 
 /* Responsive design */
 @media (max-width: 1000px) {
@@ -707,7 +741,22 @@ nav a:hover {
     .footer {
         padding: 45px 25px;
     }
+.search-box:focus-within {
+  width: 260px; 
+}
+@media (max-width: 768px) {
+  .search-box {
+    margin-top: 10px;
+    width: 100%;
+  }
+}
 
+@media (max-width: 768px) {
+  .search-box {
+    margin-top: 10px;
+    width: 100%;
+  }
+}
     .footer-container {
         grid-template-columns: 1fr;
         gap: 35px;
